@@ -1,0 +1,387 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\colortbl ;\red255\green0\blue0;}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\cf1\f0\fs22\lang9 HTML Home\cf0\par
+<html>\par
+<head>\par
+    <title> Makanan Bergizi Gw </title>\par
+    <link rel="stylesheet" href="Sumatif3.css">\par
+</head>\par
+\par
+\par
+<body>\par
+<div class="header">\par
+    <img src="images/header.jpg" class="header-img">\par
+    <div class="title">\par
+        <h1>Makanan Bergizi</h1>\par
+        <p>Makanan sehat dan lezat</p>\par
+    </div>\par
+</div>\par
+\par
+\par
+<div class="menu">\par
+    <div class="menu-item">\par
+        <button class="menu-btn">Makanan Berat</button>\par
+        <div class="submenu">\par
+            <a href="nasi.html">Nasi</a>\par
+            <a href="mie.html">Mie</a>\par
+        </div>\par
+    </div>\par
+\par
+\par
+    <div class="menu-item">\par
+        <button class="menu-btn">Makanan Ringan</button>\par
+        <div class="submenu">\par
+            <a href="snack.html">Snack</a>\par
+            <a href="dessert.html">Dessert</a>\par
+        </div>\par
+    </div>\par
+\par
+\par
+    <div class="menu-item">\par
+        <button class="menu-btn">Minuman</button>\par
+        <div class="submenu">\par
+            <a href="dingin.html">Dingin</a>\par
+            <a href="hangat.html">Hangat</a>\par
+        </div>\par
+    </div>\par
+\par
+\par
+    <div class="menu-item">\par
+        <button class="menu-btn">Jus</button>\par
+        <div class="submenu">\par
+            <a href="jus.html">Jus Segar</a>\par
+            <a href="jus.html">Jus Sirup</a>\par
+        </div>\par
+    </div>\par
+\tab\par
+\par
+    <div class="menu-item">\par
+        <button class="menu-btn">Tambahan</button>\par
+        <div class="submenu">\par
+            <a href="saos.html">Saos</a>\par
+            <a href="bumbu.html">Bumbu</a>\par
+        </div>\par
+    </div>\par
+\par
+\par
+\par
+    <div class="menu-item">\par
+        <a class="menu-btn" href="Sumatif3.html">Balik ke Home</a>\par
+    </div>\par
+</div>\par
+<script src="Sumatif3.js"></script>\par
+</body>\par
+</html>\par
+\par
+\par
+\par
+\par
+\par
+\cf1\par
+Css Home\par
+\par
+\cf0 *\{\par
+    margin:0;\par
+    padding:0;\par
+    font-family:Arial;\par
+    box-sizing:border-box;\par
+\}\par
+\par
+body\{\par
+    background:#f4f4f4;\par
+\}\par
+\par
+\par
+.header\{\par
+    position:relative;\par
+\}\par
+\par
+.header-img\{\par
+    width:100%;\par
+    height:280px;\par
+\}\par
+\par
+.title\{\par
+    position:absolute;\par
+    top:90px;\par
+    left:50px;\par
+    color:white;\par
+\}\par
+\par
+.title h1\{\par
+    font-size:45px;\par
+\}\par
+\par
+\par
+.menu\{\par
+    display:flex;\par
+    justify-content:center;\par
+    background:orange;\par
+    padding:15px;\par
+    gap:20px;\par
+\}\par
+\par
+.menu-item\{\par
+    position:relative;\par
+\}\par
+\par
+.menu-btn\{\par
+    background:white;\par
+    border:none;\par
+    padding:12px 20px;\par
+    cursor:pointer;\par
+    border-radius:8px;\par
+    font-weight:bold;\par
+    color:orange;\par
+    text-decoration:none;\par
+\}\par
+\par
+\par
+.submenu\{\par
+    display:none;\par
+    position:absolute;\par
+    top:50px;\par
+    left:50%;\par
+    transform:translateX(-50%);\par
+    background:white;\par
+    width:160px;\par
+    border-radius:10px;\par
+    box-shadow:0 0 10px lightgray;\par
+\}\par
+\par
+.menu-item:hover .submenu\{\par
+    display:block;\par
+\}\par
+\par
+.submenu a\{\par
+    display:block;\par
+    padding:12px;\par
+    text-decoration:none;\par
+    color:black;\par
+\}\par
+\par
+.submenu a:hover\{\par
+    background:#eee;\par
+\}\par
+\par
+\par
+\par
+\par
+\par
+\par
+\par
+\cf1 Js Home\cf0\par
+function buyFood()\{\par
+    alert("Berhasil dibeli!");\par
+\}\par
+\par
+\par
+\par
+\par
+\par
+\par
+\cf1 HTML Submenu\cf0\par
+<html>\par
+<head>\par
+    <title>Nasi</title>\par
+    <link rel="stylesheet" href="nasi.css">\par
+</head>\par
+\par
+<body>\par
+<div class="menu">\par
+    <a class="menu-btn" href="Sumatif3.html">Back Home</a>\par
+</div>\par
+\par
+\par
+<div class="title">\par
+    <h1>Menu Nasi</h1>\par
+</div>\par
+\par
+\par
+<div class="grid">\par
+    <div class="card">\par
+        <img src="images/nasi1.jpg">\par
+        <h3>Nasi Lemak</h3>\par
+        <p>Rp 15.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+\tab\par
+\par
+    <div class="card">\par
+        <img src="images/nasi2.jpg">\par
+        <h3>Nasi Goreng</h3>\par
+        <p>Rp 18.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+\par
+\par
+    <div class="card">\par
+        <img src="images/nasi3.jpg">\par
+        <h3>Nasi Ayam</h3>\par
+        <p>Rp 20.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+\par
+\par
+    <div class="card">\par
+        <img src="images/nasi4.jpg">\par
+        <h3>Nasi Bakar</h3>\par
+        <p>Rp 17.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+\par
+\par
+    <div class="card">\par
+        <img src="images/nasi5.jpg">\par
+        <h3>Nasi Kuning</h3>\par
+        <p>Rp 19.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+\tab\par
+\par
+    <div class="card">\par
+        <img src="images/nasi6.jpg">\par
+        <h3>Nasi Telur</h3>\par
+        <p>Rp 12.000</p>\par
+        <button onclick="buyFood()">Buy</button>\par
+    </div>\par
+</div>\par
+\par
+\par
+<script src="Sumatif3.js"></script>\par
+</body>\par
+</html>\par
+\par
+\par
+\par
+\par
+\par
+\par
+\par
+\cf1\par
+Css Submenu\cf0\par
+*\{\par
+    margin:0;\par
+    padding:0;\par
+    font-family:Arial;\par
+    box-sizing:border-box;\par
+\}\par
+\par
+body\{\par
+    background:#f4f4f4;\par
+\}\par
+\par
+\par
+.header\{\par
+    position:relative;\par
+\}\par
+\par
+.header-img\{\par
+    width:100%;\par
+    height:280px;\par
+\}\par
+\par
+.title\{\par
+    position:absolute;\par
+    top:90px;\par
+    left:50px;\par
+    color:white;\par
+\}\par
+\par
+.title h1\{\par
+    font-size:45px;\par
+\}\par
+\par
+\par
+.menu\{\par
+    display:flex;\par
+    justify-content:center;\par
+    background:orange;\par
+    padding:15px;\par
+    gap:20px;\par
+\}\par
+\par
+.menu-item\{\par
+    position:relative;\par
+\}\par
+\par
+.menu-btn\{\par
+    background:white;\par
+    border:none;\par
+    padding:12px 20px;\par
+    cursor:pointer;\par
+    border-radius:8px;\par
+    font-weight:bold;\par
+    color:orange;\par
+    text-decoration:none;\par
+\}\par
+\par
+\par
+.submenu\{\par
+    display:none;\par
+    position:absolute;\par
+    top:50px;\par
+    left:50%;\par
+    transform:translateX(-50%);\par
+    background:white;\par
+    width:160px;\par
+    border-radius:10px;\par
+    box-shadow:0 0 10px lightgray;\par
+\}\par
+\par
+.menu-item:hover .submenu\{\par
+    display:block;\par
+\}\par
+\par
+.submenu a\{\par
+    display:block;\par
+    padding:12px;\par
+    text-decoration:none;\par
+    color:black;\par
+\}\par
+\par
+.submenu a:hover\{\par
+    background:#eee;\par
+\}\par
+\par
+.grid\{\par
+    width:85%;\par
+    margin:auto;\par
+    display:grid;\par
+    grid-template-columns:repeat(3,1fr);\par
+    gap:20px;\par
+    margin-top:30px;\par
+\}\par
+\par
+.card\{\par
+    background:white;\par
+    padding:15px;\par
+    border-radius:10px;\par
+    text-align:center;\par
+    box-shadow:0 0 10px lightgray;\par
+\}\par
+\par
+.card img\{\par
+    width:100%;\par
+    height:180px;\par
+    border-radius:10px;\par
+\}\par
+\par
+.card p\{\par
+    margin:10px 0;\par
+    color:red;\par
+\}\par
+\par
+.card button\{\par
+    padding:10px 20px;\par
+    background:orange;\par
+    color:white;\par
+    border:none;\par
+    border-radius:5px;\par
+    cursor:pointer;\par
+\}\par
+\par
+\cf1\par
+}
+ 
